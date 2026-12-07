@@ -7,3 +7,10 @@
 *.out
 *.synctex.gz
 *.toc
+
+.latexmkrc
+*.fdb_latexmk
+*.fls
+*.aux
+*.log
+*.out
