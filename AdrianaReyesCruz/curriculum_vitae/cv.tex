@@ -1,0 +1,94 @@
+\documentclass[10.5pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage[margin=1.6cm,top=1.4cm,bottom=1.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
+\usepackage{paracol}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{light}{HTML}{E8EEF4}
+\definecolor{muted}{HTML}{4A4A4A}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\color{muted}
+
+\titleformat{\section}{\large\bfseries\color{accent}\scshape}{}{0em}{}[\vspace{-0.6em}\color{accent}\rule{\linewidth}{0.8pt}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=2pt,label=\textcolor{accent}{\textbullet}}
+
+\newcommand{\contact}[2]{{\color{accent}#1}\ #2}
+
+\begin{document}
+
+% ---------- Encabezado ----------
+\begin{center}
+  {\fontsize{26}{30}\selectfont\bfseries\color{accent} Ing. Adriana Reyes Cruz}\\[3pt]
+  {\large Ingeniera Matemática \textbullet{} Ciencia de Datos}\\[2pt]
+  {\small Ced. Prof. 11763038}
+\end{center}
+\vspace{-4pt}
+\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\small
+  \contact{Dirección:}{C. Venustiano Carranza s/n, Loc. Joya del Tejocote, Nicolás Romero, Edo. México, C.P. 54460}\\[2pt]
+  \contact{Cel.:}{56 17183173}\quad
+  \contact{Correo:}{\href{mailto:adrc.2129@gmail.com}{adrc.2129@gmail.com}}\quad
+  \contact{Estado civil:}{Soltera}
+}}
+
+% ---------- Objetivo ----------
+\section{Objetivos profesionales}
+Colaborar en una institución que me proporcione la oportunidad de alcanzar mis metas profesionales y personales, contribuir de manera positiva orientando mis esfuerzos a garantizar el funcionamiento óptimo y mejorar los procesos de la institución.
+
+% ---------- Experiencia ----------
+\section{Experiencia laboral}
+\textbf{\color{accent}Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSSTE)}\\
+\textit{Área de ciencia de datos} \hfill \textit{Enero de 2020 -- 2022}
+\begin{itemize}
+  \item Rediseña la estructura de datos, desarrolla bases de datos multidimensionales, y desarrolla y mantiene los ETL's con SQL Integration Services y los \textit{stored procedures}. Genera los procesos para la extracción de grandes volúmenes de información.
+  \item Realiza el análisis de la base de datos de las unidades médicas contra consumos y documenta el proceso para el análisis estadístico que se ejecutará en el predictivo de los consumos.
+  \item Apoya en el análisis predictivo de las unidades médicas contra insumos para el cálculo de la Demanda Programada Nacional (DPN), con base en el comportamiento de sus consumos y existencias, utilizando R Studio.
+  \item Opera los procesos de extracción de datos y su modelado, asociados a los tableros de control institucionales.
+  \item Elabora análisis predictivo y estadístico de la información que provee la Sala de Situación, y análisis de los insumos COVID para las unidades médicas que hacen frente a la pandemia.
+\end{itemize}
+
+% ---------- Dos columnas ----------
+\columnratio{0.5}
+\begin{paracol}{2}
+\section{Educación}
+\textbf{\color{accent}Instituto Politécnico Nacional}\\
+Ingeniería Matemática con especialidad en Finanzas
+
+\section{Idioma}
+Inglés: Intermedio
+
+\section{Aptitudes}
+\begin{itemize}
+  \item Trabajo en equipo
+  \item Capacidad de decisión
+  \item Enfoque a resultados
+  \item Resolución de problemas
+  \item Capacidad de análisis
+\end{itemize}
+
+\switchcolumn
+\section{Lenguajes de programación}
+\begin{itemize}
+  \item Manejo de información y consultas avanzadas en SQL
+  \item Programación en R Studio
+  \item Programación en Python
+\end{itemize}
+
+\section{Software}
+\begin{itemize}
+  \item \textbf{Office:} Word, PowerPoint y Excel (fórmulas, filtros, funciones matemáticas, gráficos, creación y diseño de tablas dinámicas, consulta y uso de macros).
+  \item \textbf{Google:} Sheets, Docs y Slides.
+\end{itemize}
+\end{paracol}
+
+\end{document}
